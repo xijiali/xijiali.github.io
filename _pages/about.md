@@ -62,7 +62,7 @@ Current research interests include:
   Supervisor: [Prof. Shibao Zheng](https://scholar.google.com/citations?user=vhRzLe8AAAAJ)
 
 - 2013.09 - 2017.06\
-  B.Sc. in Electronic Information Science and Technology\
+  B.Eng. in Electronic Information Science and Technology\
   Beijing University of Posts and Telecommunications (BUPT), Beijing, China
 
 # 📝 Publications
