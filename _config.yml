@@ -7,7 +7,7 @@
 
 # Site Settings
 title                    : "Jiali Xi (奚佳丽)"
-description              : "Personal Academic Homepage of Jiali Xi, East China University of Science and Technology."
+description              : ""
 repository               : "xijiali/xijiali.github.io"
 google_scholar_stats_use_cdn : true
 
@@ -23,7 +23,7 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 author:
   name             : "Jiali Xi (奚佳丽)"
   avatar           : "images/profile.jpg"
-  bio              : "Lecturer"
+  bio              : "Lecturer<br>讲师"
   location         : "ECUST | 华东理工大学"
   employer         : "Shanghai, China"
   pubmed           : 
