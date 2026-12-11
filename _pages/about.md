@@ -91,10 +91,6 @@ _IEEE Access_ (IF: 3.745). [[Paper]](https://doi.org/10.1109/ACCESS.2019.2932102
 - Spring 2027: **<u>Python Programming</u>** (Undergraduate Course)
 - Spring 2027: **<u>Multimodal Perception and Generation Technologies & Applications</u>** (Graduate Course)
 
-<div>
-  <div style="display: flex; justify-content: center;">
-    <div id="clustrmaps-widget" style="max-width: 320px; width: 100%;">
-      <script type="text/javascript" id="mapmyvisitors" src="https://mapmyvisitors.com/map.js?d=T2mMh4GA7e2H_qn30eVq3r2zXFX73ZSIGSHo9XSJPrI&cl=ffffff&w=a&t=tt&cmo=ff5387&cmn=3a8fcc"></script>
-    </div>
-  </div>
+<div style="width: 320px; max-width: 100%; margin: 30px auto;">
+  <script type="text/javascript" id="mapmyvisitors" src="//mapmyvisitors.com/map.js?d=T2mMh4GA7e2H_qn3OeVq3r2zXFX73ZSIGSHo9XSJPrI&cl=ffffff&w=a"></script>
 </div>
