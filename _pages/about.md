@@ -16,7 +16,7 @@ I am currently a Lecturer in the Department of Computer Science and Engineering,
 
 I received my Ph.D. in Information and Communication Engineering at Shanghai Jiao Tong University (SJTU), supervised by [Prof. Shibao Zheng](https://scholar.google.com/citations?user=vhRzLe8AAAAJ), with additional academic guidance from [Prof. Qianru Sun](https://scholar.google.com/citations?user=fNfrGMIAAAAJ) (Singapore Management University). Prior to that, I received my B.Eng. in Electronic Information Science and Technology from Beijing University of Posts and Telecommunications (BUPT) in 2017.
 
-My research focuses on **Spatial Intelligence and Computer Vision**, aiming to move beyond visual perception towards physical world modeling, enabling intelligent systems to understand and predict the dynamic physical world.
+My research focuses on **Spatial Intelligence** and **Computer Vision**, aiming to move beyond visual perception towards physical world modeling, enabling intelligent systems to understand and predict the dynamic physical world.
 
 Current research interests include:
 
@@ -28,7 +28,9 @@ Current research interests include:
 
 ---
 
-大家好，我是**奚佳丽**，现任华东理工大学信息科学与工程学院计算机系讲师，从事空间智能与计算机视觉相关研究。
+大家好，我是**奚佳丽**，现任华东理工大学信息科学与工程学院计算机系讲师，从事教学科研工作。
+
+我的研究聚焦于**空间智能与计算机视觉**，致力于推动人工智能从视觉感知走向物理世界建模，使智能系统具备理解和预测动态物理世界的能力。
 
 我的研究兴趣包括：
 
