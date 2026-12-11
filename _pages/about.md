@@ -3,56 +3,88 @@ permalink: /
 title: ""
 excerpt: ""
 author_profile: true
-redirect_from: 
+redirect_from:
   - /about/
   - /about.html
 ---
 
-{% if site.google_scholar_stats_use_cdn %}
-{% assign gsDataBaseUrl = "https://cdn.jsdelivr.net/gh/" | append: site.repository | append: "@" %}
-{% else %}
-{% assign gsDataBaseUrl = "https://raw.githubusercontent.com/" | append: site.repository | append: "/" %}
-{% endif %}
-{% assign url = gsDataBaseUrl | append: "google-scholar-stats/gs_data_shieldsio.json" %}
-
 <span class='anchor' id='about-me'></span>
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. Suspendisse condimentum, libero vel tempus mattis, risus risus vulputate libero, elementum fermentum mi neque vel nisl. Maecenas facilisis maximus dignissim. Curabitur mattis vulputate dui, tincidunt varius libero luctus eu. Mauris mauris nulla, scelerisque eget massa id, tincidunt congue felis. Sed convallis tempor ipsum rhoncus viverra. Pellentesque nulla orci, accumsan volutpat fringilla vitae, maximus sit amet tortor. Aliquam ultricies odio ut volutpat scelerisque. Donec nisl nisl, porttitor vitae pharetra quis, fringilla sed mi. Fusce pretium dolor ut aliquam consequat. Cras volutpat, tellus accumsan mattis molestie, nisl lacus tempus massa, nec malesuada tortor leo vel quam. Aliquam vel ex consectetur, vehicula leo nec, efficitur eros. Donec convallis non urna quis feugiat.
+Hi! I'm **Jiali Xi (奚佳丽)**.
 
-My research interest includes neural machine translation and computer vision. I have published more than 100 papers at the top international AI conferences with total <a href='https://scholar.google.com/citations?user=DhtAFkwAAAAJ'>google scholar citations <strong><span id='total_cit'>260000+</span></strong></a> (You can also use google scholar badge <a href='https://scholar.google.com/citations?user=DhtAFkwAAAAJ'><img src="https://img.shields.io/endpoint?url={{ url | url_encode }}&logo=Google%20Scholar&labelColor=f6f6f6&color=9cf&style=flat&label=citations"></a>).
+I am currently a Lecturer in the Department of Computer Science and Engineering, East China University of Science and Technology (ECUST).
 
+I received my Ph.D. in Information and Communication Engineering at Shanghai Jiao Tong University (SJTU), supervised by [Prof. Shibao Zheng](https://scholar.google.com/citations?user=vhRzLe8AAAAJ), with additional academic guidance from [Prof. Qianru Sun](https://scholar.google.com/citations?user=fNfrGMIAAAAJ) (Singapore Management University). Prior to that, I received my B.Eng. in Electronic Information Science and Technology from Beijing University of Posts and Telecommunications (BUPT) in 2017.
 
-# 🔥 News
-- *2022.02*: &nbsp;🎉🎉 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
-- *2022.02*: &nbsp;🎉🎉 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
+My research focuses on **Spatial Intelligence and Computer Vision**, aiming to move beyond visual perception towards physical world modeling, enabling intelligent systems to understand and predict the dynamic physical world.
 
-# 📝 Publications 
+Current research interests include:
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">CVPR 2016</div><img src='images/500x300.png' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
+- **Spatial Intelligence and World Models**
+- **Multimodal Learning and Reasoning**
+- **Continual Learning**
 
-[Deep Residual Learning for Image Recognition](https://openaccess.thecvf.com/content_cvpr_2016/papers/He_Deep_Residual_Learning_CVPR_2016_paper.pdf)
+💌 *I warmly welcome collaboration opportunities and invite students interested in my research to get in touch!*
 
-**Kaiming He**, Xiangyu Zhang, Shaoqing Ren, Jian Sun
+---
 
-[**Project**](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=DhtAFkwAAAAJ&citation_for_view=DhtAFkwAAAAJ:ALROH1vI_8AC) <strong><span class='show_paper_citations' data='DhtAFkwAAAAJ:ALROH1vI_8AC'></span></strong>
-- Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
-</div>
-</div>
+大家好，我是**奚佳丽**，现任华东理工大学信息科学与工程学院计算机系讲师，从事空间智能与计算机视觉相关研究。
 
-- [Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet](https://github.com), A, B, C, **CVPR 2020**
+我的研究兴趣包括：
 
-# 🎖 Honors and Awards
-- *2021.10* Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
-- *2021.09* Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
+- **空间智能和世界模型**
+- **多模态学习与推理**
+- **持续学习**
 
-# 📖 Educations
-- *2019.06 - 2022.04 (now)*, Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
-- *2015.09 - 2019.06*, Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
+💌 *欢迎学术界与产业界的合作，也欢迎对上述研究方向感兴趣的同学与我联系！*
 
-# 💬 Invited Talks
-- *2021.06*, Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
-- *2021.03*, Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet.  \| [\[video\]](https://github.com/)
+# 📂 Professional Experience
 
-# 💻 Internships
-- *2019.05 - 2020.02*, [Lorem](https://github.com/), China.
+- 2026.03 - Present\
+  Lecturer\
+  Department of Computer Science and Engineering, East China University of Science and Technology (ECUST), Shanghai, China
+
+- 2024.10 - 2026.02\
+  Algorithm Strategy Engineer\
+  Meituan-Dianping, Shanghai, China
+
+- 2022.10 - 2024.10\
+  Senior Engineer\
+  HarmonyOS, Huawei, Shanghai, China
+
+# 🎓 Education
+
+- 2017.09 - 2022.09\
+  Ph.D. in Information and Communication Engineering\
+  Shanghai Jiao Tong University (SJTU), Shanghai, China\
+  Supervisor: [Prof. Shibao Zheng](https://scholar.google.com/citations?user=vhRzLe8AAAAJ)
+
+- 2013.09 - 2017.06\
+  B.Sc. in Electronic Information Science and Technology\
+  Beijing University of Posts and Telecommunications (BUPT), Beijing, China
+
+# 📝 Publications
+
+\* Corresponding author. # Contributed equally.
+
+## 2023
+
+- **<u>Jiali Xi</u>**, Jianqiang Huang, Shibao Zheng, Qin Zhou, Bernt Schiele, Xian-Sheng Hua, Qianru Sun. Learning comprehensive global features in person re-identification: Ensuring discriminativeness of more local regions.
+_Pattern Recognition_ (IF: 7.5). [[Paper]](https://dblp.org/rec/journals/pr/XiHZZSHS23)
+
+## 2022
+
+- **<u>Jiali Xi</u>**, Qin Zhou, Xinzhe Li, Shibao Zheng. Momentum source-proxy guided initialization for unsupervised domain adaptive person re-identification.
+_Neurocomputing_ (IF: 6.0). [[Paper]](https://dblp.org/rec/journals/ijon/XiZLZ22)
+
+## 2019
+
+- **<u>Jiali Xi</u>**, Qin Zhou, Yiru Zhao, Shibao Zheng. Fine-Grained Fusion With Distractor Suppression for Video-Based Person Re-Identification.
+_IEEE Access_ (IF: 3.745). [[Paper]](https://doi.org/10.1109/ACCESS.2019.2932102)
+
+# 👔 Teaching
+
+### East China University of Science and Technology
+
+- Spring 2027: **<u>Python Programming</u>** (Undergraduate Course)
+- Spring 2027: **<u>Multimodal Perception and Generation Technologies & Applications</u>** (Graduate Course)
